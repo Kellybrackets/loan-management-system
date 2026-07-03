@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pc-gold" x1="9" y1="12" x2="113" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBE9A6"/>
+      <stop offset="0.38" stop-color="#E9C95C"/>
+      <stop offset="0.7" stop-color="#D6A019"/>
+      <stop offset="1" stop-color="#F5E4A2"/>
+    </linearGradient>
+    <linearGradient id="pc-gold-soft" x1="18" y1="26" x2="103" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4C8"/>
+      <stop offset="0.48" stop-color="#E9C95C"/>
+      <stop offset="1" stop-color="#C98F0B"/>
+    </linearGradient>
+  </defs>
+  <path d="M17 96C7 84 7 65 16 49C22 39 31 31 39 27C32 35 29 45 29 59V87C29 97 36 105 45 105C55 105 62 97 62 86V28C62 18 70 10 80 10C90 10 98 18 98 28V57C98 78 86 96 67 104C75 96 80 84 80 69V32C80 28 77 25 73 25C69 25 66 28 66 32V86C66 108 50 122 31 122C26 122 21 120 17 116C11 111 8 104 9 96C10 88 13 81 18 76C15 83 14 90 17 96Z" fill="url(#pc-gold-soft)"/>
+  <path d="M24 113C13 106 8 96 8 84C8 64 20 46 41 35C33 42 29 51 29 63V88C29 98 37 105 45 105C55 105 62 97 62 86V27C62 17 70 9 80 9C90 9 98 17 98 27V56C98 71 93 84 84 94C76 104 66 111 52 115L49 106C59 102 67 96 72 89C78 80 80 70 80 58V31C80 27 77 24 73 24C69 24 66 27 66 31V86C66 108 50 122 31 122L24 113Z" fill="url(#pc-gold)"/>
+  <path d="M22 111C11 104 5 92 5 78C5 53 21 31 48 20" stroke="url(#pc-gold)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M103 38C109 45 112 55 112 66C112 89 96 110 72 116" stroke="url(#pc-gold-soft)" stroke-width="7" stroke-linecap="round"/>
+</svg>
